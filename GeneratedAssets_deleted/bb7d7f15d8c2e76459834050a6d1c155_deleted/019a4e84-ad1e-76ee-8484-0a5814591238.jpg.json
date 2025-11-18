@@ -1,0 +1,20 @@
+{
+    "asset": "bb7d7f15d8c2e76459834050a6d1c155",
+    "fileName": "019a4e84-ad1e-76ee-8484-0a5814591238.jpg",
+    "prompt": "звезды",
+    "negativePrompt": "",
+    "model": "7ac83ec6-fbbb-4151-982b-f49c5da64d1b",
+    "modelName": "Game UI Essentials",
+    "customSeed": -1,
+    "w3CTraceId": "445458452d5f577a73bd2c7b7c305efc",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}

@@ -1,0 +1,11 @@
+{
+    "asset": "26b004732db1d424f9b35241fdc245e3",
+    "fileName": "019a4cf0-31f8-775d-a237-26a2f0d2711f.pose.json",
+    "prompt": "zombi bite player\n",
+    "negativePrompt": "",
+    "model": "9e46c009-67d8-4254-a3a0-32e3168247ee",
+    "modelName": "Text to Motion",
+    "customSeed": 1555578608,
+    "w3CTraceId": "c2721dd42da9b13ec3f9250cb207d1eb",
+    "isTrimmed": false
+}

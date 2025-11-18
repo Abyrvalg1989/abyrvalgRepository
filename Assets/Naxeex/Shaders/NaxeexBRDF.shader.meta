@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 7d053973744dc6e4daf6bf0ca60795c9
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures:
+  - _MainTex: {instanceID: 0}
+  - _Cube: {instanceID: 0}
+  - _BRDFTex: {instanceID: 0}
+  - _MaskTex: {instanceID: 0}
+  - _FreezeTex: {fileID: 2800000, guid: 6db61d01bf4b4c042a45e94160dd2e32, type: 3}
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

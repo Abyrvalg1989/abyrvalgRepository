@@ -1,0 +1,11 @@
+{
+    "asset": "1609ef778720e7244b148de69d9a3e70",
+    "fileName": "019a4d4e-ba1a-7fef-9c47-22e2683bae4a.pose.json",
+    "prompt": "Animation of a zombie idle\n.",
+    "negativePrompt": "",
+    "model": "9e46c009-67d8-4254-a3a0-32e3168247ee",
+    "modelName": "Text to Motion",
+    "customSeed": 2086692450,
+    "w3CTraceId": "eb92b04616bc6d5e3447af5b5605993b",
+    "isTrimmed": false
+}

@@ -1,0 +1,292 @@
+fileFormatVersion: 2
+guid: ede25bcf22a5b6a4ebf8de090f30acb6
+ModelImporter:
+  serializedVersion: 23
+  fileIDToRecycleName:
+    100000: 1
+    100002: 11
+    100004: 2
+    100006: 22
+    100008: 22_end
+    100010: 2_end
+    100012: 3
+    100014: 33
+    100016: 4
+    100018: 44
+    100020: 44_end
+    100022: 4_end
+    100024: //RootNode
+    100026: bartender_ accessoriess_bottle
+    100028: bartender_ accessoriess_glass
+    100030: bartender_ accessoriess_rag
+    100032: chest
+    100034: f_index.01.L
+    100036: f_index.01.L.001
+    100038: f_index.01.L.002
+    100040: f_index.01.L.003
+    100042: f_index.01.R
+    100044: f_index.01.R.001
+    100046: f_index.01.R.002
+    100048: f_index.01.R.003
+    100050: f_index.02.L
+    100052: f_index.02.L.001
+    100054: f_index.02.L.002
+    100056: f_index.02.L.003
+    100058: f_index.02.R
+    100060: f_index.02.R.001
+    100062: f_index.02.R.002
+    100064: f_index.02.R.003
+    100066: f_index.03.L
+    100068: f_index.03.L.001
+    100070: f_index.03.L.001_end
+    100072: f_index.03.L.002
+    100074: f_index.03.L.002_end
+    100076: f_index.03.L.003
+    100078: f_index.03.L.003_end
+    100080: f_index.03.L_end
+    100082: f_index.03.R
+    100084: f_index.03.R.001
+    100086: f_index.03.R.001_end
+    100088: f_index.03.R.002
+    100090: f_index.03.R.002_end
+    100092: f_index.03.R.003
+    100094: f_index.03.R.003_end
+    100096: f_index.03.R_end
+    100098: foot.L
+    100100: foot.R
+    100102: forearm.L
+    100104: forearm.R
+    100106: glass
+    100108: glass_end
+    100110: hand.L
+    100112: hand.R
+    100114: head
+    100116: head_end
+    100118: hips
+    100120: metarig
+    100122: neck
+    100124: palm.01.L
+    100126: palm.01.L.001
+    100128: palm.01.L.002
+    100130: palm.01.L.003
+    100132: palm.01.R
+    100134: palm.01.R.001
+    100136: palm.01.R.002
+    100138: palm.01.R.003
+    100140: rag
+    100142: rag_end
+    100144: shin.L
+    100146: shin.R
+    100148: shoulder.L
+    100150: shoulder.R
+    100152: spine
+    100154: thigh.L
+    100156: thigh.R
+    100158: thumb.01.L
+    100160: thumb.01.R
+    100162: thumb.02.L
+    100164: thumb.02.R
+    100166: thumb.03.L
+    100168: thumb.03.L_end
+    100170: thumb.03.R
+    100172: thumb.03.R_end
+    100174: toe.L
+    100176: toe.L_end
+    100178: toe.R
+    100180: toe.R_end
+    100182: upper_arm.L
+    100184: upper_arm.R
+    400000: 1
+    400002: 11
+    400004: 2
+    400006: 22
+    400008: 22_end
+    400010: 2_end
+    400012: 3
+    400014: 33
+    400016: 4
+    400018: 44
+    400020: 44_end
+    400022: 4_end
+    400024: //RootNode
+    400026: bartender_ accessoriess_bottle
+    400028: bartender_ accessoriess_glass
+    400030: bartender_ accessoriess_rag
+    400032: chest
+    400034: f_index.01.L
+    400036: f_index.01.L.001
+    400038: f_index.01.L.002
+    400040: f_index.01.L.003
+    400042: f_index.01.R
+    400044: f_index.01.R.001
+    400046: f_index.01.R.002
+    400048: f_index.01.R.003
+    400050: f_index.02.L
+    400052: f_index.02.L.001
+    400054: f_index.02.L.002
+    400056: f_index.02.L.003
+    400058: f_index.02.R
+    400060: f_index.02.R.001
+    400062: f_index.02.R.002
+    400064: f_index.02.R.003
+    400066: f_index.03.L
+    400068: f_index.03.L.001
+    400070: f_index.03.L.001_end
+    400072: f_index.03.L.002
+    400074: f_index.03.L.002_end
+    400076: f_index.03.L.003
+    400078: f_index.03.L.003_end
+    400080: f_index.03.L_end
+    400082: f_index.03.R
+    400084: f_index.03.R.001
+    400086: f_index.03.R.001_end
+    400088: f_index.03.R.002
+    400090: f_index.03.R.002_end
+    400092: f_index.03.R.003
+    400094: f_index.03.R.003_end
+    400096: f_index.03.R_end
+    400098: foot.L
+    400100: foot.R
+    400102: forearm.L
+    400104: forearm.R
+    400106: glass
+    400108: glass_end
+    400110: hand.L
+    400112: hand.R
+    400114: head
+    400116: head_end
+    400118: hips
+    400120: metarig
+    400122: neck
+    400124: palm.01.L
+    400126: palm.01.L.001
+    400128: palm.01.L.002
+    400130: palm.01.L.003
+    400132: palm.01.R
+    400134: palm.01.R.001
+    400136: palm.01.R.002
+    400138: palm.01.R.003
+    400140: rag
+    400142: rag_end
+    400144: shin.L
+    400146: shin.R
+    400148: shoulder.L
+    400150: shoulder.R
+    400152: spine
+    400154: thigh.L
+    400156: thigh.R
+    400158: thumb.01.L
+    400160: thumb.01.R
+    400162: thumb.02.L
+    400164: thumb.02.R
+    400166: thumb.03.L
+    400168: thumb.03.L_end
+    400170: thumb.03.R
+    400172: thumb.03.R_end
+    400174: toe.L
+    400176: toe.L_end
+    400178: toe.R
+    400180: toe.R_end
+    400182: upper_arm.L
+    400184: upper_arm.R
+    2100000: bartender_D
+    4300000: bartender_ accessoriess_bottle
+    4300002: bartender_ accessoriess_glass
+    4300004: bartender_ accessoriess_rag
+    7400000: metarig|drink_alcohol
+    7400002: metarig|Idle_1
+    7400004: metarig|pour the first glass
+    7400006: metarig|remove the glass
+    7400008: metarig|wash glass
+    7400010: metarig|wash glass.003
+    7400012: metarig|wash glass.005
+    9500000: //RootNode
+    13700000: bartender_ accessoriess_bottle
+    13700002: bartender_ accessoriess_glass
+    13700004: bartender_ accessoriess_rag
+  externalObjects: {}
+  materials:
+    importMaterials: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    optimizeMeshForGPU: 1
+    keepQuads: 0
+    weldVertices: 1
+    preserveHierarchy: 0
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    previousCalculatedGlobalScale: 0.9999999
+    hasPreviousCalculatedGlobalScale: 1
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  importAnimation: 0
+  copyAvatar: 0
+  humanDescription:
+    serializedVersion: 2
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  animationType: 2
+  humanoidOversampling: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

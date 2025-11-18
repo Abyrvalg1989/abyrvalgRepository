@@ -1,0 +1,142 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1035695949054078
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4472884192628404}
+  - component: {fileID: 114252924053408976}
+  m_Layer: 0
+  m_Name: Rifflel_AAW1_IKPoints
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4472884192628404
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1035695949054078}
+  m_LocalRotation: {x: 0.00003492189, y: 0.007138324, z: -0.0000002492901, w: 0.99997455}
+  m_LocalPosition: {x: 298.07727, y: 5.7887716, z: -1367.7252}
+  m_LocalScale: {x: 1.0000017, y: 1.0000012, z: 0.999999}
+  m_Children:
+  - {fileID: 4149464753503988}
+  - {fileID: 4721682340945184}
+  - {fileID: 4033013730393536}
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0.004, y: 0.818, z: 0}
+--- !u!114 &114252924053408976
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1035695949054078}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55c82f5d528322a43b482c8ddd29dd66, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  RightHandPoint: {fileID: 4721682340945184}
+  RightElbowPoint: {fileID: 4033013730393536}
+  LeftHandPoint: {fileID: 4149464753503988}
+  WeaponPivot: {fileID: 4472884192628404}
+--- !u!1 &1165104530177062
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4721682340945184}
+  m_Layer: 0
+  m_Name: RightHandPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4721682340945184
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1165104530177062}
+  m_LocalRotation: {x: -0.0919036, y: -0.045681413, z: -0.7382669, w: 0.6666551}
+  m_LocalPosition: {x: 0.070848845, y: -0.082511716, z: 0.44599894}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 4472884192628404}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: -10.952001, y: 4.3690004, z: -96.255005}
+--- !u!1 &1557392522192342
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4149464753503988}
+  m_Layer: 0
+  m_Name: LeftHandPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4149464753503988
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1557392522192342}
+  m_LocalRotation: {x: 0.60471255, y: -0.08055128, z: 0.7683342, w: 0.19364111}
+  m_LocalPosition: {x: -0.0629, y: 0.09, z: 0.702}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 4472884192628404}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 20.976002, y: 74.109, z: 167.623}
+--- !u!1 &1939320601419474
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4033013730393536}
+  m_Layer: 0
+  m_Name: RightElbowPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4033013730393536
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1939320601419474}
+  m_LocalRotation: {x: -0.08178397, y: -0.15418807, z: -0.592274, w: 0.786606}
+  m_LocalPosition: {x: 0.14, y: -0.156, z: -0.055}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 4472884192628404}
+  m_RootOrder: 2
+  m_LocalEulerAnglesHint: {x: -18.138, y: -8.819, z: -72.545006}

@@ -1,0 +1,142 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1349531481383578
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4435046076022748}
+  m_Layer: 0
+  m_Name: LeftHandPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4435046076022748
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1349531481383578}
+  m_LocalRotation: {x: 0.6923664, y: -0.07689749, z: 0.7153378, w: 0.05484023}
+  m_LocalPosition: {x: -0.088, y: -0.297, z: 0.687}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 4532918156224246}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 10.717001, y: 88.284004, z: 181.63399}
+--- !u!1 &1476675489740816
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4225621721170754}
+  m_Layer: 0
+  m_Name: RightElbowPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4225621721170754
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1476675489740816}
+  m_LocalRotation: {x: -0.07979737, y: -0.1568249, z: -0.59254515, w: 0.78608435}
+  m_LocalPosition: {x: 0.253, y: -0.191, z: -0.014}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 4532918156224246}
+  m_RootOrder: 2
+  m_LocalEulerAnglesHint: {x: -18.138, y: -9.203, z: -72.545006}
+--- !u!1 &1586997874803970
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4727094553087150}
+  m_Layer: 0
+  m_Name: RightHandPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4727094553087150
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1586997874803970}
+  m_LocalRotation: {x: -0.22081645, y: 0.11156726, z: -0.5757312, w: 0.77931154}
+  m_LocalPosition: {x: 0.008, y: -0.393, z: 0.283}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 4532918156224246}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: -12.457001, y: 26.007002, z: -75.799}
+--- !u!1 &1600779273138084
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4532918156224246}
+  - component: {fileID: 114154260649299118}
+  m_Layer: 0
+  m_Name: Shotguns_Strikemace_IKPoints
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4532918156224246
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1600779273138084}
+  m_LocalRotation: {x: 0, y: -0.35177624, z: 0, w: 0.93608415}
+  m_LocalPosition: {x: 297.43884, y: 5.7917013, z: -1366.5001}
+  m_LocalScale: {x: 1.0000017, y: 1.0000012, z: 1}
+  m_Children:
+  - {fileID: 4435046076022748}
+  - {fileID: 4727094553087150}
+  - {fileID: 4225621721170754}
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -41.192, z: 0}
+--- !u!114 &114154260649299118
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1600779273138084}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55c82f5d528322a43b482c8ddd29dd66, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  RightHandPoint: {fileID: 4727094553087150}
+  RightElbowPoint: {fileID: 4225621721170754}
+  LeftHandPoint: {fileID: 4435046076022748}
+  WeaponPivot: {fileID: 4532918156224246}

@@ -1,0 +1,11 @@
+{
+    "asset": "1609ef778720e7244b148de69d9a3e70",
+    "fileName": "019a4d4f-cf8c-7100-a27e-96e3302ea992.pose.json",
+    "prompt": "Animation of a zombie attack",
+    "negativePrompt": "",
+    "model": "9e46c009-67d8-4254-a3a0-32e3168247ee",
+    "modelName": "Text to Motion",
+    "customSeed": 2131776845,
+    "w3CTraceId": "69b0325f94f0172ee0bec099874d72c9",
+    "isTrimmed": false
+}

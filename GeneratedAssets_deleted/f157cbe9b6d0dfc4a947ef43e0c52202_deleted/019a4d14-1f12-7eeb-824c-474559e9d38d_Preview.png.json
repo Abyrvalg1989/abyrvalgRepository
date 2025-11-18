@@ -1,0 +1,11 @@
+{
+    "asset": "f157cbe9b6d0dfc4a947ef43e0c52202",
+    "fileName": "019a4d14-1f12-7eeb-824c-474559e9d38d_Preview.png",
+    "prompt": "wood",
+    "negativePrompt": "",
+    "model": "44ec3749-963a-44b1-aa54-dc19f6ed8ab2",
+    "modelName": "Unity Texture2D",
+    "customSeed": 160087510,
+    "w3CTraceId": "f22f70111900f88960ff5cad4729c5dd",
+    "refinementMode": "Generation"
+}

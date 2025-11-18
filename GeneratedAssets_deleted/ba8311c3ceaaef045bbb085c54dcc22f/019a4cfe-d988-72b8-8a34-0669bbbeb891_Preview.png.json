@@ -1,0 +1,11 @@
+{
+    "asset": "ba8311c3ceaaef045bbb085c54dcc22f",
+    "fileName": "019a4cfe-d988-72b8-8a34-0669bbbeb891_Preview.png",
+    "prompt": "3D map or location",
+    "negativePrompt": "",
+    "model": "44ec3749-963a-44b1-aa54-dc19f6ed8ab2",
+    "modelName": "Unity Texture2D",
+    "customSeed": 1763066859,
+    "w3CTraceId": "e5ac55b2b67eefd5eba79ce32f529d88",
+    "refinementMode": "Generation"
+}

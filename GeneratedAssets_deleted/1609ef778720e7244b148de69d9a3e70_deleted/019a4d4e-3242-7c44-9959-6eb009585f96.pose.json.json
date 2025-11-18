@@ -1,0 +1,11 @@
+{
+    "asset": "1609ef778720e7244b148de69d9a3e70",
+    "fileName": "019a4d4e-3242-7c44-9959-6eb009585f96.pose.json",
+    "prompt": "Animation of a zombie standing still.",
+    "negativePrompt": "",
+    "model": "9e46c009-67d8-4254-a3a0-32e3168247ee",
+    "modelName": "Text to Motion",
+    "customSeed": 1465986161,
+    "w3CTraceId": "aa2cbb2833e824f63d50011cade5dd59",
+    "isTrimmed": false
+}

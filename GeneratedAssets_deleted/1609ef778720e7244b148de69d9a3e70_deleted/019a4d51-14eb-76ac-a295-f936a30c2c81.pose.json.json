@@ -1,0 +1,11 @@
+{
+    "asset": "1609ef778720e7244b148de69d9a3e70",
+    "fileName": "019a4d51-14eb-76ac-a295-f936a30c2c81.pose.json",
+    "prompt": "медленный удар рукой ",
+    "negativePrompt": "",
+    "model": "9e46c009-67d8-4254-a3a0-32e3168247ee",
+    "modelName": "Text to Motion",
+    "customSeed": 486638202,
+    "w3CTraceId": "2ddae424c107267c12628d35dc0c0428",
+    "isTrimmed": false
+}

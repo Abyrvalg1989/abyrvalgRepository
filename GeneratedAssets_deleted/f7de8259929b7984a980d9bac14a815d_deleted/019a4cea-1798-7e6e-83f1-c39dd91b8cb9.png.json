@@ -1,0 +1,20 @@
+{
+    "asset": "f7de8259929b7984a980d9bac14a815d",
+    "fileName": "019a4cea-1798-7e6e-83f1-c39dd91b8cb9.png",
+    "prompt": "beautiful stone texture",
+    "negativePrompt": "",
+    "model": "5b5b2af1-6ea4-4266-b087-cc9f3bf4f450",
+    "modelName": "Flux.1 Dev",
+    "customSeed": -1,
+    "w3CTraceId": "484b91bc0e149e16533d97614c86dcc6",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}

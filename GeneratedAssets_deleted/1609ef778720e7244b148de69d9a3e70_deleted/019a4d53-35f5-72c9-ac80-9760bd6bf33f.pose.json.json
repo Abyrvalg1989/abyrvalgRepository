@@ -1,0 +1,11 @@
+{
+    "asset": "1609ef778720e7244b148de69d9a3e70",
+    "fileName": "019a4d53-35f5-72c9-ac80-9760bd6bf33f.pose.json",
+    "prompt": "hit, palm, hand, slow, try, bite",
+    "negativePrompt": "",
+    "model": "9e46c009-67d8-4254-a3a0-32e3168247ee",
+    "modelName": "Text to Motion",
+    "customSeed": 1092594052,
+    "w3CTraceId": "7f868daa0c40da0fb40539098a6bf7c6",
+    "isTrimmed": false
+}

@@ -1,0 +1,11 @@
+{
+    "asset": "1609ef778720e7244b148de69d9a3e70",
+    "fileName": "019a4d51-87cc-7a0f-9f92-2d37db63ed0c.pose.json",
+    "prompt": "hit",
+    "negativePrompt": "",
+    "model": "9e46c009-67d8-4254-a3a0-32e3168247ee",
+    "modelName": "Text to Motion",
+    "customSeed": 1550913684,
+    "w3CTraceId": "3da41be6b746d2a9e1c6653951849351",
+    "isTrimmed": false
+}

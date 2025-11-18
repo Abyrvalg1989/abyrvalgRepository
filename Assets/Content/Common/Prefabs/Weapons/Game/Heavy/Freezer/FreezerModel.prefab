@@ -1,0 +1,247 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1700602334469214
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4994071264287836}
+  - component: {fileID: 4228671674677547689}
+  - component: {fileID: 114584662316418252}
+  m_Layer: 9
+  m_Name: FreezerModel
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4994071264287836
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1700602334469214}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1.0000012, y: 1.0000018, z: 1.0000011}
+  m_Children:
+  - {fileID: 155886339660052332}
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4228671674677547689
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1700602334469214}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e35674b4c362e248a8923b5231bfa71, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  WeaponMuzzle: {fileID: 4612571417580832867}
+  SleevesThrowPoint: {fileID: 0}
+  IKLeftHandTarget: {fileID: 2615999236713019925}
+--- !u!114 &114584662316418252
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1700602334469214}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 176b63d3ace2ab04295da006f05e04bf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  meshAssetContainers:
+  - assetName: mesh_weapon_Heavy_Freezer
+    meshComponentsContainer:
+      skinnedMeshRenderers: []
+      meshFilters:
+      - {fileID: 2423209150100940321}
+      particleSystems: []
+  materialAssetContainers:
+  - assetName: material_weapon_Heavy_Freezer
+    renderers:
+    - {fileID: 5594651466883711194}
+    dummyMaterial: {fileID: 2100000, guid: 4de77f3fb962ee54d857be227c75d58b, type: 2}
+    materialIndex: 0
+--- !u!1 &1673102385638130391
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2615999236713019925}
+  m_Layer: 0
+  m_Name: LeftHandTarget
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2615999236713019925
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1673102385638130391}
+  m_LocalRotation: {x: -0.054942008, y: -0.81327903, z: 0.5780418, w: 0.03776571}
+  m_LocalPosition: {x: -0.016507408, y: 0.076289356, z: 0.107704885}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 155886339660052332}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: 2.785, y: -117.67901, z: 85.283005}
+--- !u!1 &3251460841245365343
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4612571417580832867}
+  m_Layer: 9
+  m_Name: Muzzle
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4612571417580832867
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3251460841245365343}
+  m_LocalRotation: {x: -0.0035903933, y: -0.71326286, z: 0.004695061, w: 0.70087177}
+  m_LocalPosition: {x: -0.5068428, y: -0.0017521083, z: 0.15436092}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 155886339660052332}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: -77.79201, y: -85.994, z: -12.045001}
+--- !u!1001 &8917809962285831111
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 4994071264287836}
+    m_Modifications:
+    - target: {fileID: 3919923018855633693, guid: cc01e12b4ceba9240ace02dd5615a378,
+        type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3919923018855633693, guid: cc01e12b4ceba9240ace02dd5615a378,
+        type: 3}
+      propertyPath: m_ReceiveShadows
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3919923018855633693, guid: cc01e12b4ceba9240ace02dd5615a378,
+        type: 3}
+      propertyPath: m_LightProbeUsage
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3919923018855633693, guid: cc01e12b4ceba9240ace02dd5615a378,
+        type: 3}
+      propertyPath: m_ReflectionProbeUsage
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6512938485366830566, guid: cc01e12b4ceba9240ace02dd5615a378,
+        type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4300000, guid: f9966507e35011a429d3e7c7a641893f, type: 2}
+    - target: {fileID: 7275583609339101698, guid: cc01e12b4ceba9240ace02dd5615a378,
+        type: 3}
+      propertyPath: m_Name
+      value: freez-gun
+      objectReference: {fileID: 0}
+    - target: {fileID: 8785323466014942379, guid: cc01e12b4ceba9240ace02dd5615a378,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.073
+      objectReference: {fileID: 0}
+    - target: {fileID: 8785323466014942379, guid: cc01e12b4ceba9240ace02dd5615a378,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.015
+      objectReference: {fileID: 0}
+    - target: {fileID: 8785323466014942379, guid: cc01e12b4ceba9240ace02dd5615a378,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.099
+      objectReference: {fileID: 0}
+    - target: {fileID: 8785323466014942379, guid: cc01e12b4ceba9240ace02dd5615a378,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.11574382
+      objectReference: {fileID: 0}
+    - target: {fileID: 8785323466014942379, guid: cc01e12b4ceba9240ace02dd5615a378,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.043349266
+      objectReference: {fileID: 0}
+    - target: {fileID: 8785323466014942379, guid: cc01e12b4ceba9240ace02dd5615a378,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.5735709
+      objectReference: {fileID: 0}
+    - target: {fileID: 8785323466014942379, guid: cc01e12b4ceba9240ace02dd5615a378,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.8097781
+      objectReference: {fileID: 0}
+    - target: {fileID: 8785323466014942379, guid: cc01e12b4ceba9240ace02dd5615a378,
+        type: 3}
+      propertyPath: m_RootOrder
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8785323466014942379, guid: cc01e12b4ceba9240ace02dd5615a378,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -7.9160004
+      objectReference: {fileID: 0}
+    - target: {fileID: 8785323466014942379, guid: cc01e12b4ceba9240ace02dd5615a378,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 11.826
+      objectReference: {fileID: 0}
+    - target: {fileID: 8785323466014942379, guid: cc01e12b4ceba9240ace02dd5615a378,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: -71.442
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: cc01e12b4ceba9240ace02dd5615a378, type: 3}
+--- !u!4 &155886339660052332 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8785323466014942379, guid: cc01e12b4ceba9240ace02dd5615a378,
+    type: 3}
+  m_PrefabInstance: {fileID: 8917809962285831111}
+  m_PrefabAsset: {fileID: 0}
+--- !u!33 &2423209150100940321 stripped
+MeshFilter:
+  m_CorrespondingSourceObject: {fileID: 6512938485366830566, guid: cc01e12b4ceba9240ace02dd5615a378,
+    type: 3}
+  m_PrefabInstance: {fileID: 8917809962285831111}
+  m_PrefabAsset: {fileID: 0}
+--- !u!23 &5594651466883711194 stripped
+MeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 3919923018855633693, guid: cc01e12b4ceba9240ace02dd5615a378,
+    type: 3}
+  m_PrefabInstance: {fileID: 8917809962285831111}
+  m_PrefabAsset: {fileID: 0}

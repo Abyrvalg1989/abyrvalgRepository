@@ -1,0 +1,5 @@
+C:/3dExperince/My project (1)/.utmp/RelWithDebInfo/54163c4c/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/3dExperince/My project (1)/.utmp/RelWithDebInfo/54163c4c/armeabi-v7a/CMakeFiles/rebuild_cache.dir
+C:/3dExperince/My project (1)/.utmp/RelWithDebInfo/54163c4c/armeabi-v7a/GameActivity/CMakeFiles/game.dir
+C:/3dExperince/My project (1)/.utmp/RelWithDebInfo/54163c4c/armeabi-v7a/GameActivity/CMakeFiles/edit_cache.dir
+C:/3dExperince/My project (1)/.utmp/RelWithDebInfo/54163c4c/armeabi-v7a/GameActivity/CMakeFiles/rebuild_cache.dir

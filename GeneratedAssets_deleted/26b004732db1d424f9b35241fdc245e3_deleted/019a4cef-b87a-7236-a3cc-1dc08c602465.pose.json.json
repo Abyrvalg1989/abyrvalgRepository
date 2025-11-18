@@ -1,0 +1,11 @@
+{
+    "asset": "26b004732db1d424f9b35241fdc245e3",
+    "fileName": "019a4cef-b87a-7236-a3cc-1dc08c602465.pose.json",
+    "prompt": "jump fly",
+    "negativePrompt": "",
+    "model": "9e46c009-67d8-4254-a3a0-32e3168247ee",
+    "modelName": "Text to Motion",
+    "customSeed": 1050760675,
+    "w3CTraceId": "fc5fe4b5bdc0a47849c0cda91e49a551",
+    "isTrimmed": false
+}

@@ -1,0 +1,376 @@
+fileFormatVersion: 2
+guid: d8855034fde72004abb974caea078884
+ModelImporter:
+  serializedVersion: 23
+  fileIDToRecycleName:
+    100000: dulo
+    100002: Grenade_Molotov
+    100004: Grenade_Usual
+    100006: Heawy_DanceGun
+    100008: Heawy_FlameThrower
+    100010: Heawy_freezer
+    100012: Heawy_G4
+    100014: Heawy_GraviGun
+    100016: Heawy_heawylaser
+    100018: Heawy_ImpulseRifle
+    100020: Heawy_MachineGun
+    100022: Heawy_Minigun
+    100024: Heawy_Minigun_Dummy
+    100026: Heawy_Minigun_Dummy 1
+    100028: Heawy_RPG_BMB
+    100030: Heawy_RPG_Dulo
+    100032: Melee_Bagette
+    100034: Melee_Bayonet
+    100036: Melee_Cane
+    100038: Melee_Machete
+    100040: Melee_megacatana
+    100042: Melee_Melee_K25
+    100044: Melee_Pixkaxe
+    100046: Melee_SelfieStick
+    100048: Melee_WorkHummer
+    100050: Pistol_AerostatGun
+    100052: Pistol_AssaultRevolver
+    100054: Pistol_Blaster
+    100056: Pistol_ColtM4
+    100058: Pistol_G71
+    100060: Pistol_P20
+    100062: Pistol_TaurBull
+    100064: rifle_AAW1
+    100066: rifle_AssaultGun
+    100068: rifle_Laser_rifle
+    100070: rifle_MGun
+    100072: rifle_TF9
+    100074: rifle_TF9 1
+    100076: Shotgun_Be4
+    100078: Shotgun_Strikemace
+    100080: Shotgun_T4
+    100082: SMG_AS2
+    100084: SMG_Chick
+    100086: SMG_Edon
+    100088: SMG_EGRM
+    100090: SMG_TRP
+    100092: //RootNode
+    100094: Heawy_Minigun_body_Dummy
+    100096: Heawy_Minigun_dulo_Dummy
+    400000: dulo
+    400002: Grenade_Molotov
+    400004: Grenade_Usual
+    400006: Heawy_DanceGun
+    400008: Heawy_FlameThrower
+    400010: Heawy_freezer
+    400012: Heawy_G4
+    400014: Heawy_GraviGun
+    400016: Heawy_heawylaser
+    400018: Heawy_ImpulseRifle
+    400020: Heawy_MachineGun
+    400022: Heawy_Minigun
+    400024: Heawy_Minigun_Dummy
+    400026: Heawy_Minigun_Dummy 1
+    400028: Heawy_RPG_BMB
+    400030: Heawy_RPG_Dulo
+    400032: Melee_Bagette
+    400034: Melee_Bayonet
+    400036: Melee_Cane
+    400038: Melee_Machete
+    400040: Melee_megacatana
+    400042: Melee_Melee_K25
+    400044: Melee_Pixkaxe
+    400046: Melee_SelfieStick
+    400048: Melee_WorkHummer
+    400050: Pistol_AerostatGun
+    400052: Pistol_AssaultRevolver
+    400054: Pistol_Blaster
+    400056: Pistol_ColtM4
+    400058: Pistol_G71
+    400060: Pistol_P20
+    400062: Pistol_TaurBull
+    400064: rifle_AAW1
+    400066: rifle_AssaultGun
+    400068: rifle_Laser_rifle
+    400070: rifle_MGun
+    400072: rifle_TF9
+    400074: rifle_TF9 1
+    400076: Shotgun_Be4
+    400078: Shotgun_Strikemace
+    400080: Shotgun_T4
+    400082: SMG_AS2
+    400084: SMG_Chick
+    400086: SMG_Edon
+    400088: SMG_EGRM
+    400090: SMG_TRP
+    400092: //RootNode
+    400094: Heawy_Minigun_body_Dummy
+    400096: Heawy_Minigun_dulo_Dummy
+    2100000: rifle
+    2100002: 'Material #2'
+    2100004: weapon_3
+    2100006: smg
+    2100008: pistol
+    2100010: w_6
+    2100012: w7
+    2100014: w_8
+    2100016: W_9
+    2300000: dulo
+    2300002: Grenade_Molotov
+    2300004: Grenade_Usual
+    2300006: Heawy_DanceGun
+    2300008: Heawy_FlameThrower
+    2300010: Heawy_freezer
+    2300012: Heawy_G4
+    2300014: Heawy_GraviGun
+    2300016: Heawy_heawylaser
+    2300018: Heawy_ImpulseRifle
+    2300020: Heawy_MachineGun
+    2300022: Heawy_Minigun
+    2300024: Heawy_RPG_BMB
+    2300026: Heawy_RPG_Dulo
+    2300028: Melee_Bagette
+    2300030: Melee_Bayonet
+    2300032: Melee_Cane
+    2300034: Melee_Machete
+    2300036: Melee_megacatana
+    2300038: Melee_Melee_K25
+    2300040: Melee_Pixkaxe
+    2300042: Melee_SelfieStick
+    2300044: Melee_WorkHummer
+    2300046: Pistol_AerostatGun
+    2300048: Pistol_AssaultRevolver
+    2300050: Pistol_Blaster
+    2300052: Pistol_ColtM4
+    2300054: Pistol_G71
+    2300056: Pistol_P20
+    2300058: Pistol_TaurBull
+    2300060: rifle_AAW1
+    2300062: rifle_AssaultGun
+    2300064: rifle_Laser_rifle
+    2300066: rifle_MGun
+    2300068: rifle_TF9
+    2300070: rifle_TF9 1
+    2300072: Shotgun_Be4
+    2300074: Shotgun_Strikemace
+    2300076: Shotgun_T4
+    2300078: SMG_AS2
+    2300080: SMG_Chick
+    2300082: SMG_Edon
+    2300084: SMG_EGRM
+    2300086: SMG_TRP
+    3300000: dulo
+    3300002: Grenade_Molotov
+    3300004: Grenade_Usual
+    3300006: Heawy_DanceGun
+    3300008: Heawy_FlameThrower
+    3300010: Heawy_freezer
+    3300012: Heawy_G4
+    3300014: Heawy_GraviGun
+    3300016: Heawy_heawylaser
+    3300018: Heawy_ImpulseRifle
+    3300020: Heawy_MachineGun
+    3300022: Heawy_Minigun
+    3300024: Heawy_RPG_BMB
+    3300026: Heawy_RPG_Dulo
+    3300028: Melee_Bagette
+    3300030: Melee_Bayonet
+    3300032: Melee_Cane
+    3300034: Melee_Machete
+    3300036: Melee_megacatana
+    3300038: Melee_Melee_K25
+    3300040: Melee_Pixkaxe
+    3300042: Melee_SelfieStick
+    3300044: Melee_WorkHummer
+    3300046: Pistol_AerostatGun
+    3300048: Pistol_AssaultRevolver
+    3300050: Pistol_Blaster
+    3300052: Pistol_ColtM4
+    3300054: Pistol_G71
+    3300056: Pistol_P20
+    3300058: Pistol_TaurBull
+    3300060: rifle_AAW1
+    3300062: rifle_AssaultGun
+    3300064: rifle_Laser_rifle
+    3300066: rifle_MGun
+    3300068: rifle_TF9
+    3300070: rifle_TF9 1
+    3300072: Shotgun_Be4
+    3300074: Shotgun_Strikemace
+    3300076: Shotgun_T4
+    3300078: SMG_AS2
+    3300080: SMG_Chick
+    3300082: SMG_Edon
+    3300084: SMG_EGRM
+    3300086: SMG_TRP
+    4300000: rifle_TF9
+    4300002: rifle_TF9
+    4300004: rifle_AAW1
+    4300006: rifle_AssaultGun
+    4300008: rifle_MGun
+    4300010: Heawy_ImpulseRifle
+    4300012: Heawy_MachineGun
+    4300014: Heawy_G4
+    4300016: Heawy_RPG_Dulo
+    4300018: Heawy_RPG_BMB
+    4300020: Shotgun_Be4
+    4300022: Shotgun_Strikemace
+    4300024: Shotgun_T4
+    4300026: SMG_Chick
+    4300028: SMG_TRP
+    4300030: SMG_AS2
+    4300032: SMG_Edon
+    4300034: Pistol_G71
+    4300036: Pistol_P20
+    4300038: Pistol_AssaultRevolver
+    4300040: Pistol_TaurBull
+    4300042: Pistol_ColtM4
+    4300044: SMG_EGRM
+    4300046: Heawy_heawylaser
+    4300048: rifle_Laser_rifle
+    4300050: Pistol_Blaster
+    4300052: Melee_WorkHummer
+    4300054: Melee_megacatana
+    4300056: Melee_SelfieStick
+    4300058: Melee_Bayonet
+    4300060: Melee_Pixkaxe
+    4300062: Melee_Bagette
+    4300064: Melee_Cane
+    4300066: Melee_Machete
+    4300068: Melee_Melee_K25
+    4300070: Heawy_GraviGun
+    4300072: Heawy_DanceGun
+    4300074: Grenade_Usual
+    4300076: Grenade_Molotov
+    4300078: Heawy_FlameThrower
+    4300080: Pistol_AerostatGun
+    4300082: Heawy_freezer
+    4300084: dulo
+    4300086: Heawy_Minigun
+    2186277476908879412: ImportLogs
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Material #2'
+    second: {fileID: 2100000, guid: b9a4b39fa2a46094d9ed0d84d25f45e2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: W_9
+    second: {fileID: 2100000, guid: 22491e5fbcfc47043bf7010e34afd7ca, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pistol
+    second: {fileID: 2100000, guid: 813fdda29c9551542ae56022b2a8904b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: rifle
+    second: {fileID: 2100000, guid: fd8ac90d6d196744e988fdd779b3a4ad, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: smg
+    second: {fileID: 2100000, guid: 34abf1f05cf48bd41829951ed222a5a5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: w7
+    second: {fileID: 2100000, guid: 9dff53792b6d8e34497b61079ef8540e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: w_6
+    second: {fileID: 2100000, guid: 4f044f531aaf0134cb2d45a6c8eaa8e4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: w_8
+    second: {fileID: 2100000, guid: 1522030670a7a7a48b4882eb12615831, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: weapon_3
+    second: {fileID: 2100000, guid: 2fd0e4f91b5c4a04fa8fffa0d9ecb96f, type: 2}
+  materials:
+    importMaterials: 0
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 0.001
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    optimizeMeshForGPU: 1
+    keepQuads: 0
+    weldVertices: 1
+    preserveHierarchy: 0
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    previousCalculatedGlobalScale: 1
+    hasPreviousCalculatedGlobalScale: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 2
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  importAnimation: 0
+  copyAvatar: 0
+  humanDescription:
+    serializedVersion: 2
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  animationType: 0
+  humanoidOversampling: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

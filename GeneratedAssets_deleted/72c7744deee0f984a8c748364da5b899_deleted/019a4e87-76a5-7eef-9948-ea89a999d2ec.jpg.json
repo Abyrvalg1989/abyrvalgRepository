@@ -1,0 +1,20 @@
+{
+    "asset": "72c7744deee0f984a8c748364da5b899",
+    "fileName": "019a4e87-76a5-7eef-9948-ea89a999d2ec.jpg",
+    "prompt": "yellow star\n",
+    "negativePrompt": "",
+    "model": "7ac83ec6-fbbb-4151-982b-f49c5da64d1b",
+    "modelName": "Game UI Essentials",
+    "customSeed": -1,
+    "w3CTraceId": "754c8b1a7cd748ba96cf6141e98869ad",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}
